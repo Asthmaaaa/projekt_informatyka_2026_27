@@ -1,4 +1,4 @@
-# Arkanoid - Etap I
+# Arkanoid - Etap I s209002
 
 ## Klasy i odpowiedzialności
 - **Paletka** - paletka gracza: pozycja, ruch w lewo/prawo, pilnowanie granic ekranu, rysowanie.
